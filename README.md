@@ -1,16 +1,36 @@
-# React + Vite
+# Sistema de Reservas para Restaurantes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con **React** que permite gestionar reservas de clientes en un restaurante de forma sencilla.
 
-Currently, two official plugins are available:
+##  Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+El sistema permite registrar reservas, visualizar la lista de clientes y evitar horarios duplicados.
+Además, los datos se almacenan en **localStorage**, permitiendo que la información se mantenga incluso al recargar la página.
 
-## React Compiler
+##  Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript
+* HTML
+* CSS
+* LocalStorage
+* Vite
 
-## Expanding the ESLint configuration
+##  Funcionalidades
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Registrar reservas de clientes
+* Visualizar lista de reservas
+* Eliminar reservas
+* Validar horarios para evitar duplicados
+* Persistencia de datos con localStorage
+
+##  Estructura del proyecto
+
+* `src/` → Componentes de React
+* `public/` → Archivos públicos
+* `index.html` → Página principal
+* `package.json` → Dependencias del proyecto
+
+##  Autor
+
+Proyecto desarrollado para el curso **Desarrollo de Interfaces2**.
